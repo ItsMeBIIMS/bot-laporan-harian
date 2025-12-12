@@ -1,0 +1,29 @@
+# ENV & Secrets
+.env
+bot_password.txt
+group_id.txt
+
+# Runtime / private data
+shared_map.json
+report_tags.json
+
+# Generated images
+target_image.jpg
+target_re_image.jpg
+laporan_image.jpg
+laporan_*.jpg
+
+# Output folders
+saved_laporan/
+saved_laporan_update/
+
+# Python cache
+__pycache__/
+*.pyc
+*.log
+
+# VS Code
+.vscode/
+
+# Google service account key (kalau ada)
+bot-daily-*.json

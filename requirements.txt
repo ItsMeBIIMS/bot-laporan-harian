@@ -1,0 +1,12 @@
+python-telegram-bot>=20.0
+Pillow
+pytesseract
+opencv-python
+python-doctr
+pytz
+
+# Notes:
+# - On Windows you must also install the Tesseract OCR native binary (https://github.com/tesseract-ocr/tesseract).
+#   Example with Chocolatey: `choco install tesseract` (run as admin).
+# - python-doctr (docTR) may require a PyTorch backend and model downloads on first run. See project docs: https://github.com/mindee/doctr
+# - If you prefer a lighter setup (no docTR), remove `python-doctr` from this file.
