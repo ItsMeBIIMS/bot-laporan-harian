@@ -38,7 +38,7 @@ def load_password():
                 return f.read().strip()
     except Exception:
         pass
-    return "Anuanu2012"
+    return "Apayaakowkowkowk"
 
 def save_password(pw: str):
     try:
